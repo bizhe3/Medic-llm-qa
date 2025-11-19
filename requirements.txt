@@ -1,0 +1,16 @@
+torch
+transformers>=4.45.0
+datasets
+accelerate
+bitsandbytes
+peft
+trl
+
+langchain
+langchain-community
+chromadb
+faiss-cpu
+
+kaggle
+jupyter
+ipykernel
